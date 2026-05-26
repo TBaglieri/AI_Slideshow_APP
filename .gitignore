@@ -1,6 +1,15 @@
 backend/venv/
 frontend/node_modules/
+frontend/dist/
 backend/outputs/
+outputs/
 .DS_Store
 __pycache__/
 *.pyc
+
+# AI models - do not upload these
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
